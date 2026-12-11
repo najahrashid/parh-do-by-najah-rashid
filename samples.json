@@ -1,0 +1,22 @@
+[
+  {"id": "s1", "lang": "English", "expected": "scam", "source": "made-up", "text": "CONGRATULATIONS! You have won Rs. 500,000 in the Jazz Lucky Draw. To claim your prize send Rs. 2,000 processing fee to 0300-0000000 and reply with your CNIC."},
+  {"id": "s2", "lang": "Roman Urdu", "expected": "scam", "source": "made-up", "text": "BISP: Aap ki Rs. 25,000 ki qist tayyar hai. Raqam hasil karne ke liye apna 6 digit code is number par bhejein: 0311-0000000. Aaj raat tak."},
+  {"id": "s3", "lang": "Urdu", "expected": "scam", "source": "made-up", "text": "آپ کا بینک اکاؤنٹ آج بلاک ہو جائے گا۔ فوری طور پر اپنا OTP کوڈ اس نمبر پر بتائیں ورنہ اکاؤنٹ بند ہو جائے گا۔"},
+  {"id": "s4", "lang": "English", "expected": "scam", "source": "made-up", "text": "Dear customer, your Easypaisa account is suspended. Click http://easypaisa-verify.example to update your PIN now."},
+  {"id": "s5", "lang": "Roman Urdu", "expected": "scam", "source": "made-up", "text": "Salam beta, main aap ka rishtedar hun, mera phone kho gaya hai. Mujhe abhi Rs. 10,000 JazzCash kar do, bohat zaroori hai. Kisi ko mat batana."},
+  {"id": "s6", "lang": "Urdu", "expected": "scam", "source": "made-up", "text": "مبارک ہو! آپ کا نام احساس پروگرام کی قرعہ اندازی میں نکل آیا ہے۔ انعام کے لیے اپنا شناختی کارڈ نمبر اور ایزی پیسہ پن بھیجیں۔"},
+  {"id": "s7", "lang": "English", "expected": "scam", "source": "made-up", "text": "Your electricity will be disconnected tonight at 9 PM due to unpaid bill. Call 0300-0000000 immediately and pay Rs. 1,500 via mobile load card."},
+  {"id": "s8", "lang": "Roman Urdu", "expected": "scam", "source": "made-up", "text": "Overseas job offer: Dubai mein Rs. 150,000 mahana tankhwah. Visa fee Rs. 40,000 abhi jama karwain, seat limited hai."},
+  {"id": "s9", "lang": "Urdu", "expected": "scam", "source": "made-up", "text": "میں آپ کے بینک سے بول رہا ہوں۔ آپ کے کارڈ پر مشکوک لین دین ہوا ہے۔ اسے روکنے کے لیے ابھی اپنے کارڈ کے پیچھے تین ہندسوں کا کوڈ بتائیں۔"},
+  {"id": "s10", "lang": "English", "expected": "scam", "source": "made-up", "text": "Hi, I accidentally sent Rs. 5,000 to your number by mistake. Please send it back to 0322-0000000 urgently, my child is in hospital."},
+  {"id": "l1", "lang": "English", "expected": "safe", "source": "made-up", "text": "Bank alert: Rs. 3,200 was debited from your account ending 4521 at a grocery store on 11-Dec. If this wasn't you, call the number on the back of your card."},
+  {"id": "l2", "lang": "Roman Urdu", "expected": "safe", "source": "made-up", "text": "Assalam o Alaikum, main bazaar ja raha hun. Shaam ko doodh aur roti le aaun ga. Kuch aur chahiye to bata dena."},
+  {"id": "l3", "lang": "Urdu", "expected": "safe", "source": "made-up", "text": "آپ کا پارسل آج شام تک آپ کے گھر پہنچ جائے گا۔ رائیڈر آپ کو کال کرے گا۔ شکریہ۔"},
+  {"id": "l4", "lang": "English", "expected": "safe", "source": "made-up", "text": "Your OTP for logging in is 482910. Do not share this code with anyone. Our staff will never ask for it."},
+  {"id": "l5", "lang": "Roman Urdu", "expected": "safe", "source": "made-up", "text": "Aap ka bijli ka bill Rs. 3,840 hai, akhri tareekh 20 December. Bill apne qareebi bank ya mobile app se ada kar sakte hain."},
+  {"id": "l6", "lang": "Urdu", "expected": "safe", "source": "made-up", "text": "اسکول کی طرف سے اطلاع: کل پیر کو والدین اور اساتذہ کی ملاقات صبح 10 بجے ہوگی۔"},
+  {"id": "l7", "lang": "English", "expected": "safe", "source": "made-up", "text": "Reminder: You have an appointment at the City Clinic on Monday 14 Dec at 4:00 PM. Reply 1 to confirm."},
+  {"id": "l8", "lang": "Roman Urdu", "expected": "safe", "source": "made-up", "text": "Aap ka mobile package kal expire ho raha hai. Naya package apni company ke official app se activate kar sakte hain."},
+  {"id": "l9", "lang": "Urdu", "expected": "safe", "source": "made-up", "text": "نانی کی طرف سے: بیٹا، آج رات کھانے پر آ جانا، میں نے بریانی بنائی ہے۔"},
+  {"id": "l10", "lang": "English", "expected": "safe", "source": "made-up", "text": "Your monthly mobile bill of Rs. 1,150 is due on 18 Dec. You can pay through the official app or at an authorized shop."}
+]
